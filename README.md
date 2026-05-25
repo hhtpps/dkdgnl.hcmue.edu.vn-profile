@@ -1,1 +1,1 @@
-# dkdgnl.hcmue.edu.vn-profile
+# dkdgnl.hcmue.edu.vn/profile
